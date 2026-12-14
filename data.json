@@ -716,7 +716,389 @@
         "wk16-emily-0-54": true,
         "wk16-emily-0-55": true
       }
+    },
+    "2026-12-14": {
+      "tasks": [
+        {
+          "id": "wk18-adrian-0",
+          "child": "adrian",
+          "day": 0,
+          "type": "homework",
+          "subject": "ELA",
+          "details": "Complete and pass i-Ready My Path lesson 1 of 2. Both lessons are due Friday, Dec. 18.",
+          "order": 0
+        },
+        {
+          "id": "wk18-adrian-1",
+          "child": "adrian",
+          "day": 0,
+          "type": "study",
+          "subject": "ELA",
+          "details": "Review The Chronicles of Narnia, chapters 11–17, for Tuesday, Dec. 15’s quiz.",
+          "order": 1
+        },
+        {
+          "id": "wk18-adrian-2",
+          "child": "adrian",
+          "day": 0,
+          "type": "study",
+          "subject": "Greek Math",
+          "details": "Review decimal addition, subtraction, multiplication, and division for Tuesday, Dec. 15’s test.",
+          "order": 2
+        },
+        {
+          "id": "wk18-adrian-3",
+          "child": "adrian",
+          "day": 0,
+          "type": "study",
+          "subject": "Science",
+          "details": "Review human organs and their functions for Monday, Dec. 14’s mini-quiz, if it has not already been taken.",
+          "order": 3
+        },
+        {
+          "id": "wk18-adrian-4",
+          "child": "adrian",
+          "day": 1,
+          "type": "homework",
+          "subject": "Greek Language",
+          "details": "Start HW 17, Exercise 1 (PDF p. 2): read the Unit 29 farm-trip passage and complete sections A–B (true/false and picture matching). Due Jan. 4; suggested work-ahead day.",
+          "order": 4
+        },
+        {
+          "id": "wk18-adrian-5",
+          "child": "adrian",
+          "day": 2,
+          "type": "homework",
+          "subject": "ELA",
+          "details": "Complete and pass i-Ready My Path lesson 2 of 2.",
+          "order": 5
+        },
+        {
+          "id": "wk18-adrian-6",
+          "child": "adrian",
+          "day": 2,
+          "type": "homework",
+          "subject": "Greek Language",
+          "details": "Finish Exercise 1, sections C–D (multiple choice and equivalent phrases). Due Jan. 4; suggested work-ahead day.",
+          "order": 6
+        },
+        {
+          "id": "wk18-adrian-7",
+          "child": "adrian",
+          "day": 2,
+          "type": "homework",
+          "subject": "Philosophy",
+          "details": "Answer the Sticky Question: “Can video games play the players?” The newsletter gives no due date or response format.",
+          "order": 7
+        },
+        {
+          "id": "wk18-adrian-8",
+          "child": "adrian",
+          "day": 3,
+          "type": "homework",
+          "subject": "Greek Language",
+          "details": "Check HW 17 and submit it on Archie before Jan. 4. Suggested early submission; paper copies are not accepted.",
+          "order": 8
+        },
+        {
+          "id": "wk18-adrian-9",
+          "child": "adrian",
+          "day": 4,
+          "type": "homework",
+          "subject": "ELA",
+          "details": "Read for leisure during winter break, as requested on the reading homework sheet.",
+          "order": 9
+        },
+        {
+          "id": "wk18-adrian-10",
+          "child": "adrian",
+          "day": 0,
+          "type": "note",
+          "subject": "Missing homework — American Math",
+          "details": "This week’s geometry/area-and-perimeter homework is listed as uploaded on Archie, but no American Math PDF was supplied.",
+          "order": 10
+        },
+        {
+          "id": "wk18-adrian-11",
+          "child": "adrian",
+          "day": 0,
+          "type": "note",
+          "subject": "Missing homework — Greek Math",
+          "details": "The newsletter assigns Homework 17, due Tuesday, Dec. 22. The supplied Homework 16 is dated Dec. 7–11 and was due Dec. 13; Homework 17 is missing.",
+          "order": 11
+        },
+        {
+          "id": "wk18-adrian-12",
+          "child": "adrian",
+          "day": 0,
+          "type": "note",
+          "subject": "American Math quiz dates unclear",
+          "details": "The current newsletter repeats Dec. 1 and Dec. 4 mini-quiz dates. No current-week quiz date is confirmed.",
+          "order": 12
+        },
+        {
+          "id": "wk18-bianca-13",
+          "child": "bianca",
+          "day": 0,
+          "type": "homework",
+          "subject": "American Math",
+          "details": "Complete IXL GPN and MS6. Skip any lessons already completed in class; all assigned math IXLs are due Sunday, Dec. 20.",
+          "order": 13
+        },
+        {
+          "id": "wk18-bianca-14",
+          "child": "bianca",
+          "day": 0,
+          "type": "homework",
+          "subject": "ELA",
+          "details": "Pass i-Ready lesson 1 of 2 this week (confirmed in the 3rd-grade newsletter).",
+          "order": 14
+        },
+        {
+          "id": "wk18-bianca-15",
+          "child": "bianca",
+          "day": 0,
+          "type": "study",
+          "subject": "ELA",
+          "details": "Review central idea, summarizing, and vocabulary for Monday, Dec. 14’s reading test, if it has not already been taken.",
+          "order": 15
+        },
+        {
+          "id": "wk18-bianca-16",
+          "child": "bianca",
+          "day": 0,
+          "type": "homework",
+          "subject": "Greek Language",
+          "details": "Work ahead on HW 14, PDF p. 2: circle the correct vocabulary answer for each picture. The packet is assigned over winter break and due Jan. 4.",
+          "order": 16
+        },
+        {
+          "id": "wk18-bianca-17",
+          "child": "bianca",
+          "day": 1,
+          "type": "homework",
+          "subject": "American Math",
+          "details": "Complete IXL FYX and QGP. Skip lessons already completed in class.",
+          "order": 17
+        },
+        {
+          "id": "wk18-bianca-18",
+          "child": "bianca",
+          "day": 1,
+          "type": "homework",
+          "subject": "Greek Language",
+          "details": "Work ahead on HW 14, PDF p. 3: match time-of-day and TV vocabulary to the pictures. Due Jan. 4.",
+          "order": 18
+        },
+        {
+          "id": "wk18-bianca-19",
+          "child": "bianca",
+          "day": 2,
+          "type": "homework",
+          "subject": "American Math",
+          "details": "Complete IXL CPB, 8XQ, and V9Q. Skip lessons already completed in class.",
+          "order": 19
+        },
+        {
+          "id": "wk18-bianca-20",
+          "child": "bianca",
+          "day": 2,
+          "type": "homework",
+          "subject": "ELA",
+          "details": "Pass i-Ready lesson 2 of 2 this week.",
+          "order": 20
+        },
+        {
+          "id": "wk18-bianca-21",
+          "child": "bianca",
+          "day": 2,
+          "type": "homework",
+          "subject": "Greek Language",
+          "details": "Work ahead on HW 14, PDF p. 4: circle the correct answer for the time and TV pictures. Due Jan. 4.",
+          "order": 21
+        },
+        {
+          "id": "wk18-bianca-22",
+          "child": "bianca",
+          "day": 3,
+          "type": "homework",
+          "subject": "American Math",
+          "details": "Complete IXL NB2, TSY, and QXM. Skip lessons already completed in class. Due Sunday, Dec. 20.",
+          "order": 22
+        },
+        {
+          "id": "wk18-bianca-23",
+          "child": "bianca",
+          "day": 3,
+          "type": "homework",
+          "subject": "Greek Language",
+          "details": "Work ahead on HW 14, PDF p. 5: fill the blanks with the correct word. Check all four activity pages and keep the packet to bring back Jan. 4.",
+          "order": 23
+        },
+        {
+          "id": "wk18-bianca-24",
+          "child": "bianca",
+          "day": 0,
+          "type": "note",
+          "subject": "Missing homework — Greek Math",
+          "details": "The newsletter lists CLASSWORK posted on Archie, but the division assignment was not supplied. Confirm whether any of it needs to be completed at home.",
+          "order": 24
+        },
+        {
+          "id": "wk18-bianca-25",
+          "child": "bianca",
+          "day": 0,
+          "type": "note",
+          "subject": "Missing ELA sheet for 3C",
+          "details": "The supplied ELA PDF is labeled 3D/3E. The newsletter confirms two passed i-Ready lessons for Bianca, but the 3C home-learning instructions are missing. The 3D/3E IXL assignments and Wednesday test have not been added to her checklist.",
+          "order": 25
+        },
+        {
+          "id": "wk18-bianca-26",
+          "child": "bianca",
+          "day": 0,
+          "type": "note",
+          "subject": "Science — only if staying home Monday/Tuesday",
+          "details": "There is explicitly no Science homework. Students staying home because of G20 closures must complete a separate Virtual Packet from Archie → Classwork and submit it by Tuesday, Dec. 15. That packet was not supplied.",
+          "order": 26
+        },
+        {
+          "id": "wk18-emily-27",
+          "child": "emily",
+          "day": 0,
+          "type": "homework",
+          "subject": "American Math",
+          "details": "Complete Performance Task 1, “The Apartment Building” (PDF pp. 2–3; workbook pp. 85–86). Print the packet and keep it in the green folder for collection after winter break.",
+          "order": 27
+        },
+        {
+          "id": "wk18-emily-28",
+          "child": "emily",
+          "day": 0,
+          "type": "study",
+          "subject": "Greek Math",
+          "details": "Practice the ×2 and ×4 multiplication tables for Tuesday, Dec. 15’s quiz.",
+          "order": 28
+        },
+        {
+          "id": "wk18-emily-29",
+          "child": "emily",
+          "day": 0,
+          "type": "study",
+          "subject": "Greek Language",
+          "details": "Print, complete, and review Chapter 4 study-guide Exercise 4 (PDF p. 2): choose the correct words for the school sentences. Test is Wednesday, Dec. 16.",
+          "order": 29
+        },
+        {
+          "id": "wk18-emily-30",
+          "child": "emily",
+          "day": 0,
+          "type": "study",
+          "subject": "Science",
+          "details": "Review Earth Structures: rocks, minerals, and types of soil for Monday, Dec. 14’s assessment, if it has not already been taken.",
+          "order": 30
+        },
+        {
+          "id": "wk18-emily-31",
+          "child": "emily",
+          "day": 1,
+          "type": "homework",
+          "subject": "American Math",
+          "details": "Complete Performance Task 2, “At the Zoo” (PDF pp. 4–5; workbook pp. 90–91).",
+          "order": 31
+        },
+        {
+          "id": "wk18-emily-32",
+          "child": "emily",
+          "day": 1,
+          "type": "homework",
+          "subject": "Greek Math",
+          "details": "Work ahead on HW 16, Exercise 1 (PDF p. 1): find ×8 products and missing factors. Due Jan. 4 in the blue folder.",
+          "order": 32
+        },
+        {
+          "id": "wk18-emily-33",
+          "child": "emily",
+          "day": 1,
+          "type": "study",
+          "subject": "Greek Language",
+          "details": "Complete and review Chapter 4 study-guide Exercises 5–6 (PDF pp. 3–4): write answers to the questions and choose the correct words. Review all three pages for Wednesday’s test, including present-tense verbs.",
+          "order": 33
+        },
+        {
+          "id": "wk18-emily-34",
+          "child": "emily",
+          "day": 2,
+          "type": "homework",
+          "subject": "American Math",
+          "details": "Complete Performance Task 3, “The Farmers’ Market” (PDF pp. 6–7; workbook pp. 95–96).",
+          "order": 34
+        },
+        {
+          "id": "wk18-emily-35",
+          "child": "emily",
+          "day": 2,
+          "type": "homework",
+          "subject": "Greek Math",
+          "details": "Work ahead on HW 16, Exercise 2 (PDF p. 2, top): use 2 + 2 and 5 − 1 to multiply by 4. Due Jan. 4.",
+          "order": 35
+        },
+        {
+          "id": "wk18-emily-36",
+          "child": "emily",
+          "day": 3,
+          "type": "homework",
+          "subject": "American Math",
+          "details": "Complete Performance Task 4, “On the Subway” (PDF pp. 8–9; workbook pp. 100–101). Keep all four tasks in the green folder to return after winter break.",
+          "order": 36
+        },
+        {
+          "id": "wk18-emily-37",
+          "child": "emily",
+          "day": 3,
+          "type": "homework",
+          "subject": "American Math",
+          "details": "Check Freckle and complete any pending lessons before returning from winter break.",
+          "order": 37
+        },
+        {
+          "id": "wk18-emily-38",
+          "child": "emily",
+          "day": 3,
+          "type": "homework",
+          "subject": "Greek Math",
+          "details": "Work ahead on HW 16, Exercise 3 (PDF p. 2, bottom): use 4 + 4 and 10 − 2 to multiply by 8. Check the packet and keep it in the blue folder for Jan. 4.",
+          "order": 38
+        },
+        {
+          "id": "wk18-emily-40",
+          "child": "emily",
+          "day": 0,
+          "type": "note",
+          "subject": "American Math — only if absent Monday/Tuesday",
+          "details": "Separate classwork must be downloaded from Archie → CW, completed at home, and returned in the green folder. That classwork was not supplied.",
+          "order": 40
+        }
+      ],
+      "completed": {},
+      "sourceFiles": [
+        "2nd.pdf",
+        "3rd.pdf",
+        "5th.pdf",
+        "AJ Dec_6_HW.pdf",
+        "AJ Homework_16.pdf",
+        "AJ Greek Language Homework 17.pdf",
+        "AJ 5th Grade Reading HW Week 18.pdf",
+        "BB HW#14 Greek Language 3rd grade.pdf",
+        "BB American Math HW 15.pdf",
+        "BB Science HW 17 .pdf",
+        "BB Alvarez ELA HW Dec. 14-17.pdf",
+        "EF 16. 2nd Grade Greek Math HW16.pdf",
+        "EF 2nd Grade American Math HW#17.pdf",
+        "EF Study guide-and TEST Announcement -Chapter 4.pdf"
+      ],
+      "planningNote": "Teacher-specified days retained. Undated weekly work and Jan. 4 packets distributed as a suggested work-ahead plan. Current newsletters override outdated assessment dates; wrong-section tasks are not assigned."
     }
   },
-  "sourceNote": "Assignments copied from the previously verified November 30–December 4 PDFs. New homework has not been supplied for later weeks."
+  "sourceNote": "December 14–18 assignments verified against the supplied newsletters and PDFs. Prior weeks retained."
 }
